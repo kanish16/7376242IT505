@@ -1,0 +1,10 @@
+{
+  "name": "notification_app_be",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js"
+  }
+}
